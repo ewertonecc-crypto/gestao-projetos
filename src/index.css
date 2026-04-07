@@ -1,4 +1,4 @@
-@import url('https://fonts.googleapis.com/css2?family=Syne:wght@400;500;600;700;800&family=DM+Mono:wght@300;400;500&family=Inter:wght@300;400;500;600&display=swap');
+﻿@import url('https://fonts.googleapis.com/css2?family=Syne:wght@400;500;600;700;800&family=DM+Mono:wght@300;400;500&family=Inter:wght@300;400;500;600&display=swap');
 
 @tailwind base;
 @tailwind components;
@@ -69,16 +69,16 @@
   .badge-execucao  { @apply bg-cyan-500/10  text-cyan-300  border border-cyan-500/20; }
   .badge-planejamento { @apply bg-indigo-500/10 text-indigo-300 border border-indigo-500/20; }
   .badge-revisao   { @apply bg-amber-500/10  text-amber-300  border border-amber-500/20; }
-  .badge-concluido { @apply bg-emerald-500/10 text-emerald-300 border border-emerald-500/15; }
-  .badge-cancelado { @apply bg-rose-500/10   text-rose-300   border border-rose-500/15; }
+  .badge-concluido { @apply bg-emerald-500/10 text-emerald-300 border border-emerald-500/20; }
+  .badge-cancelado { @apply bg-rose-500/10   text-rose-300   border border-rose-500/20; }
   .badge-rascunho  { @apply bg-slate-500/10  text-slate-400  border border-slate-500/20; }
-  .badge-suspenso  { @apply bg-yellow-500/10 text-yellow-300 border border-yellow-500/15; }
+  .badge-suspenso  { @apply bg-yellow-500/10 text-yellow-300 border border-yellow-500/20; }
   .badge-ativo     { @apply bg-emerald-500/10 text-emerald-400 border border-emerald-500/20; }
 
   /* Priority pills */
-  .prio-urgente { @apply bg-rose-500/12    text-rose-400   border border-rose-500/25   text-[9.5px] font-mono font-semibold tracking-wide px-2 py-0.5 rounded; }
-  .prio-alta    { @apply bg-amber-500/12   text-amber-400  border border-amber-500/25  text-[9.5px] font-mono font-semibold tracking-wide px-2 py-0.5 rounded; }
-  .prio-media   { @apply bg-indigo-500/12  text-indigo-400 border border-indigo-500/25 text-[9.5px] font-mono font-semibold tracking-wide px-2 py-0.5 rounded; }
+  .prio-urgente { @apply bg-rose-500/10    text-rose-400   border border-rose-500/20   text-[9.5px] font-mono font-semibold tracking-wide px-2 py-0.5 rounded; }
+  .prio-alta    { @apply bg-amber-500/10   text-amber-400  border border-amber-500/20  text-[9.5px] font-mono font-semibold tracking-wide px-2 py-0.5 rounded; }
+  .prio-media   { @apply bg-indigo-500/10  text-indigo-400 border border-indigo-500/20 text-[9.5px] font-mono font-semibold tracking-wide px-2 py-0.5 rounded; }
   .prio-baixa   { @apply bg-slate-500/10   text-slate-500  border border-slate-500/15  text-[9.5px] font-mono font-semibold tracking-wide px-2 py-0.5 rounded; }
 
   /* Cards */
